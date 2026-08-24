@@ -1,0 +1,6 @@
+{
+  "name": "Hidmona Money Transfer",
+  "description": "Production-grade, pixel-perfect money transfer platform with live FX exchange rates, auth modals, user dashboard, and interactive multi-step transfer workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

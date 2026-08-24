@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///E:/project-2026/hidmona-nextjs-v2/src/app/not-found.tsx"],"sourcesContent":["export default function NotFound() {\n  return (\n    <div className=\"min-h-screen flex items-center justify-center bg-[#F8FAFC] p-6\">\n      <div className=\"text-center\">\n        <p className=\"text-sm font-bold text-[#E53935]\">404</p>\n        <h1 className=\"mt-2 text-3xl font-black text-slate-900\">Page not found</h1>\n        <a href=\"/\" className=\"inline-block mt-6 rounded-xl bg-[#E53935] px-5 py-3 text-sm font-bold text-white\">Back home</a>\n      </div>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;oBAAE,WAAU;8BAAmC;;;;;;8BAChD,8OAAC;oBAAG,WAAU;8BAA0C;;;;;;8BACxD,8OAAC;oBAAE,MAAK;oBAAI,WAAU;8BAAmF;;;;;;;;;;;;;;;;;AAIjH","debugId":null}}]
+}
