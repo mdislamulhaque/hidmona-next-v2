@@ -7,7 +7,7 @@ import { useApp } from '@/context/AppContext';
 export function DashboardAuthGuard({ children }: { children: React.ReactNode }) {
   const { isLoggedIn,authHydrated  } = useApp();
   const router = useRouter();
-  // const [ready, setReady] = useState(false);
+  
 
   useEffect(() => {
   if (!authHydrated) return;
