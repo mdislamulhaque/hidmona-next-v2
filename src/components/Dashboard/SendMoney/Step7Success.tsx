@@ -15,14 +15,12 @@ export const Step7Success: React.FC = () => {
     transactions,
     setSelectedTxForDetail,
     addToast,
-    userProfile,
   } = useApp();
 
   const latestTx = transactions[0];
 
   const details = getReceiptDetails({
     transferState,
-    user: userProfile,
     latestTx,
   });
 
