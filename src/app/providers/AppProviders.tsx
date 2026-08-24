@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { AppProvider, useApp } from '@/context/AppContext';
 import { ToastContainer } from '@/components/ToastContainer';
 import type { DashboardTab } from '@/types';
+import { ThemeProvider } from 'next-themes';
 
 const routeToTab: Record<string, DashboardTab> = {
   '/dashboard': 'overview',
@@ -34,10 +35,17 @@ function NavigationSync() {
 
 export function AppProviders({ children }: { children: React.ReactNode }) {
   return (
-    <AppProvider>
-      <NavigationSync />
-      {children}
-      <ToastContainer />
-    </AppProvider>
+    <ThemeProvider
+  attribute="class"
+  defaultTheme="light"
+  enableSystem={false}
+  disableTransitionOnChange
+>
+  <AppProvider>
+    <NavigationSync />
+    {children}
+    <ToastContainer />
+  </AppProvider>
+</ThemeProvider>
   );
 }

@@ -223,6 +223,7 @@
     --leading-tight: 1.25;
     --leading-snug: 1.375;
     --leading-relaxed: 1.625;
+    --radius-sm: .25rem;
     --radius-md: .375rem;
     --radius-lg: .5rem;
     --radius-xl: .75rem;
@@ -1485,6 +1486,10 @@
     border-radius: var(--radius-md);
   }
 
+  .rounded-sm {
+    border-radius: var(--radius-sm);
+  }
+
   .rounded-xl {
     border-radius: var(--radius-xl);
   }
@@ -2024,6 +2029,10 @@
     .fill-white\/20 {
       fill: color-mix(in oklab, var(--color-white) 20%, transparent);
     }
+  }
+
+  .object-cover {
+    object-fit: cover;
   }
 
   .p-0\.5 {
