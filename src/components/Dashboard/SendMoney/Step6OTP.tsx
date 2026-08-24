@@ -125,7 +125,9 @@ export const Step6OTP: React.FC = () => {
         {otp.map((digit, idx) => (
           <input
             key={idx}
-            ref={(el) => (inputRefs.current[idx] = el)}
+            ref={(el) => {
+              inputRefs.current[idx] = el;
+            }}
             type="text"
             maxLength={1}
             value={digit}

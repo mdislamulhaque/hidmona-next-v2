@@ -3473,7 +3473,9 @@ const Step6OTP = ()=>{
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "flex justify-center gap-2.5 my-6",
                 children: otp.map((digit, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                        ref: (el)=>inputRefs.current[idx] = el,
+                        ref: (el)=>{
+                            inputRefs.current[idx] = el;
+                        },
                         type: "text",
                         maxLength: 1,
                         value: digit,
@@ -3503,13 +3505,13 @@ const Step6OTP = ()=>{
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                            lineNumber: 143,
+                            lineNumber: 145,
                             columnNumber: 28
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                    lineNumber: 142,
+                    lineNumber: 144,
                     columnNumber: 11
                 }, ("TURBOPACK compile-time value", void 0)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                     onClick: handleResend,
@@ -3519,25 +3521,25 @@ const Step6OTP = ()=>{
                             className: "w-3.5 h-3.5"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                            lineNumber: 150,
+                            lineNumber: 152,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                             children: "Resend OTP Code"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                            lineNumber: 151,
+                            lineNumber: 153,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                    lineNumber: 146,
+                    lineNumber: 148,
                     columnNumber: 11
                 }, ("TURBOPACK compile-time value", void 0))
             }, void 0, false, {
                 fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                lineNumber: 140,
+                lineNumber: 142,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3550,14 +3552,14 @@ const Step6OTP = ()=>{
                             className: "w-5 h-5 animate-spin"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                            lineNumber: 164,
+                            lineNumber: 166,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                             children: "Verifying Payment..."
                         }, void 0, false, {
                             fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                            lineNumber: 165,
+                            lineNumber: 167,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
@@ -3567,21 +3569,21 @@ const Step6OTP = ()=>{
                             className: "w-5 h-5"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                            lineNumber: 169,
+                            lineNumber: 171,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                             children: "Verify & Complete Payment"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                            lineNumber: 170,
+                            lineNumber: 172,
                             columnNumber: 13
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true)
             }, void 0, false, {
                 fileName: "[project]/src/components/Dashboard/SendMoney/Step6OTP.tsx",
-                lineNumber: 157,
+                lineNumber: 159,
                 columnNumber: 7
             }, ("TURBOPACK compile-time value", void 0))
         ]
